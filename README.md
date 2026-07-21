@@ -1,103 +1,135 @@
 # 👋 Ahoj, jsem Jiří Koňařík
 
-## AI Product Builder | AI Workflow Designer | AI Problem Solver
-
-Nejsem klasický programátor.
-
-Mou silnou stránkou je navrhnout produkt, rozdělit složitý problém na malé části a pomocí AI nástrojů jej přeměnit ve skutečné řešení.
-
-Věřím, že budoucnost vývoje nebude stát jen na psaní kódu, ale především na schopnosti správně řídit AI.
+> **Od nápadu k produktu pomocí AI.**
 
 ---
 
-# Co umím
+## O mně
 
-- 🧠 Navrhnout nový digitální produkt od nuly
-- 🤖 Využívat AI jako vývojový tým
-- 📋 Rozdělit projekt na milníky
-- 🎯 Připravovat přesná zadání pro AI
-- 🔍 Testovat a ověřovat výsledky
-- 🚀 Iterativně zlepšovat produkt
-- 💡 Přemýšlet nad produktem očima uživatele
+Baví mě řešit skutečné problémy pomocí umělé inteligence.
+
+Nejsem klasický programátor. Mou silnou stránkou je navrhnout řešení, rozdělit složitý problém na zvládnutelné kroky a efektivně využít AI při tvorbě digitálních produktů.
+
+Na každém projektu se snažím propojit lidské přemýšlení s možnostmi moderních AI nástrojů. Věřím, že největší hodnotu nepřináší samotná umělá inteligence, ale člověk, který ji dokáže správně vést.
 
 ---
 
-# Hlavní projekty
+# Jak pracuji
+
+Každý projekt začínám několika jednoduchými otázkami.
+
+- Jaký problém řeším?
+- Pro koho řešení vzniká?
+- Jak poznám, že bude opravdu užitečné?
+- Jak může AI celý proces zrychlit nebo zlepšit?
+
+Teprve potom navrhuji produkt, rozděluji práci na jednotlivé milníky a připravuji zadání pro AI.
+
+Věřím, že kvalitní výsledek nevzniká jedním promptem, ale dobře řízeným procesem.
+
+---
+
+# Projekty
 
 ## 📱 KONO FIT
 
 Offline-first mobilní aplikace zaměřená na výživu a zdravý životní styl.
 
-### Projekt zahrnuje
-
-- sledování kalorií
-- makroživiny
-- pitný režim
-- offline databázi potravin
-- vlastní parser jídel
-- historii jídelníčku
-- AI roadmapu
-- návrh uživatelského prostředí
-- produktovou architekturu
+Projekt vzniká od prvního nápadu s využitím AI.
 
 ### Moje role
 
-- Product Owner
-- AI Workflow Designer
-- Product Designer
-- Tester
-- AI Project Manager
+- návrh produktu
+- návrh funkcí
+- plánování roadmapy
+- AI workflow
+- testování
+- řízení vývoje
+- kontrola kvality
+
+### Cíl projektu
+
+Vytvořit jednoduchou aplikaci, která umožní pohodlné sledování stravy i bez připojení k internetu.
 
 ---
 
 ## 🤖 AI_DEV_SYSTEM
 
-Vlastní systém pro řízení vývoje aplikací pomocí AI.
+Systém pro řízení vývoje aplikací pomocí AI.
 
-Projekt kombinuje:
+Projekt vznikl při vývoji KONO FIT jako způsob, jak efektivně organizovat spolupráci mezi člověkem, AI a GitHubem.
 
-- ChatGPT jako architekta
-- Codex jako implementátora
-- GitHub jako zdroj pravdy
-- vývoj po milnících
-- přesná zadání
-- kontrolu rozsahu změn
+Součástí systému je:
+
+- práce po jednotlivých milnících
+- přesně definovaná zadání
+- kontrola rozsahu změn
 - průběžné testování
+- dokumentace rozhodnutí
 
 ---
 
 ## 📸 Virtuální prohlídky
 
-Profesionální virtuální prohlídky firem, obchodů, hotelů a dalších provozoven.
+Ve své fotografické praxi využívám AI také při tvorbě:
 
-Součástí práce je:
-
-- fotografie
-- zpracování panoramat
-- publikace
-- práce s Google Business Profile
-- návrh marketingového využití
+- obchodních prezentací
+- marketingových materiálů
+- návrhů služeb
+- pracovních postupů
+- obchodní komunikace
 
 ---
 
-# AI nástroje
+# Technologie a nástroje
+
+### AI
 
 - ChatGPT
 - Codex
-- GitHub
+
+### Vývoj
+
 - Flutter
+- Dart
+- Hive
+- Riverpod
+- GitHub
 - Android Studio
-- GitHub Copilot
-- AI prompt engineering
+
+### Produktivita
+
+- Gamma
+- Canva
+
+---
+
+# Co mě charakterizuje
+
+- Přemýšlím v souvislostech.
+- Umím rozdělit velký problém na malé kroky.
+- Hledám jednoduchá řešení složitých úkolů.
+- Rád propojuji technologie s potřebami uživatelů.
+- Neustále hledám nové možnosti využití AI v praxi.
+- Baví mě učit se nové věci a posouvat projekty dál.
 
 ---
 
 # Co hledám
 
-Hledám příležitost být součástí týmu, který využívá AI k tvorbě skutečných produktů.
+Hledám příležitost podílet se na vývoji produktů, kde AI není jen módní pojem, ale skutečný pracovní nástroj.
 
-Rád se učím nové postupy, rychle se přizpůsobuji a baví mě hledat nové způsoby využití umělé inteligence při řešení reálných problémů.
+Nejvíce mě motivuje možnost učit se od zkušených lidí, přicházet s novými nápady a podílet se na projektech, které mají reálný dopad.
 
 ---
 
-⭐ Děkuji za návštěvu mého profilu.
+# Kontakt
+
+📧 E-mail: jirka.kono.foto@gmail.com
+
+
+🌍 GitHub: https://github.com/kono-34
+
+---
+
+> **„Nevyužívám AI k nahrazení práce člověka. Využívám ji k tomu, abych dokázal vytvářet produkty, které bych sám nikdy vytvořit nedokázal.“**
